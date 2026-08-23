@@ -1,0 +1,16 @@
+{
+  "name": "CraftFlow Studio",
+  "short_name": "StudioApp",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#9333ea",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/512x512/9333ea/ffffff?text=CS",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
